@@ -31,6 +31,7 @@ public class ReflectingActivity : Activity
 
         Console.WriteLine();
         Console.WriteLine("Now ponder on each of the following questions as they relate to this experience.");
+
         Console.Write("You may begin in: ");
         ShowCountDown(5);
 
@@ -60,7 +61,7 @@ public class ReflectingActivity : Activity
 
         string question = _availableQuestions[index];
 
-        _availableQuestions.RemoveAll(index);
+        _availableQuestions.RemoveAt(index);
 
         return question;
     }
