@@ -30,7 +30,19 @@ public abstract class Goal
     public abstract bool IsComplete();
     public virtual string GetDetailsString()
     {
-        return "";
+        string status;
+
+        if (IsComplete())
+        {
+            status = "[X]";
+        }
+
+        else
+        {
+            status = "[ ]";
+        }
+
+        return $"{status} {_shortName} ({_description})";
     }
 
     public abstract string GetStringRepresentation();
