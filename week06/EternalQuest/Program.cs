@@ -6,8 +6,8 @@ class Program
     {
         Console.WriteLine("Hello World! This is the EternalQuest Project.");
 
-        GoalManager manager = new GoalManager();
+        GoalManager goalManager = new GoalManager();
 
-        manager.Start();
+        goalManager.Start();
     }
 }

@@ -114,7 +114,7 @@ public class GoalManager
             return;
         }
 
-        Console.Write("What id the name of your goal? ");
+        Console.Write("What is the name of your goal? ");
         string name = Console.ReadLine();
 
         Console.Write("What is the short description of it? ");
@@ -125,6 +125,8 @@ public class GoalManager
             Console.WriteLine("Please provide a name and description without commas.");
             return;
         }
+
+        Console.Write("What is the amount of points associated with this goal? ");
 
         if (!int.TryParse(Console.ReadLine(), out int points) || points <= 0)
         {

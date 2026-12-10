@@ -1,0 +1,2 @@
+0
+SimpleGoal:Plan Life,To plan outcomes of life.,5,False
